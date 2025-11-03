@@ -1,0 +1,153 @@
+
+/*
+This styling sheet will represent the common templates for our webpages
+Developer: Kevin Blair
+
+
+*/
+
+a:link
+{
+    text-decoration: none;
+
+}
+a:visited 
+{ 
+    text-decoration: none; 
+}  
+a:hover , a:active 
+{
+    background-color: black;
+    color: white;
+}
+
+#actors
+{
+    font-size: 20px; 
+}
+.category
+{
+    font-size: 20px;
+}
+
+#body
+{
+    float:left;
+}
+
+.siteTitle /*The title of our website*/
+{
+    text-align: center;
+
+}
+
+h1
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#horizontalTab /*The horizontal navigation menu*/
+{
+    list-style-type: none;	
+    background-color: green;	
+}
+
+#horizontalTab li /*Each link on the horizontal bar*/
+{
+    display: inline-block;
+    font-size: 20px;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+
+}
+
+#leftNav ul 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: lightgrey;
+
+}
+
+
+
+#leftNav /*Properties of the left navigation bar*/
+{
+    width: 120px;
+    float: left;
+    clear: both;
+    margin-right:15px; 
+}
+
+
+#leftNav ul li /*styling of links on the left navigation bar*/
+{
+    font-size: 20px;
+    list-style-type: none;
+    padding: 10px;
+    width: 10px;
+
+}
+
+.logo
+{
+
+    width: 100px;
+    height: 100px;
+
+    /*position: absolute;*/
+
+}
+
+
+.main_content {
+    float: left;
+    margin-left: 20px;
+}
+
+.main_content ul li {
+    list-style-type: none;
+    margin-left: 20px;
+}
+
+#myItems
+{
+
+}
+h4
+{
+    text-align: center;	
+}
+.checked /*This propety checks are stars*/
+{
+    color: green;
+}
+.movieTitle
+{
+    font-weight: bold;
+    font-size: 18px;
+}
+.save_it /*Design attibutes for the save it button*/
+{
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 125px;
+}
+table
+{
+    height: 70px;
+    padding-bottom: 90px;
+}
+th , td
+{
+
+    padding: 20px;
+}
+
+footer {
+    clear:both;
+}
